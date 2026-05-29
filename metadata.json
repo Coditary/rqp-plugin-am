@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "am",
+  "version": "0.1.0",
+  "summary": "ReqPack wrapper for AppMan",
+  "description": "Thin ReqPack Lua plugin for rootless AppMan AppImage and portable app management",
+  "license": "MIT"
+}
